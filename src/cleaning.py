@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv(r"C:\Users\sukhm\OneDrive\Desktop\pydev\TAT_\port_data.csv")
+df = pd.read_csv(r"data/port_data.csv")
 
 print(df.shape)
 print(df.head())
